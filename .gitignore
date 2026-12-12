@@ -1,0 +1,22 @@
+# temporary files
+*~
+*#
+*.c#
+
+#compiled files
+*.out
+*.o
+*.a
+*.so
+unit_tests
+kiki_chess
+*.sh
+*.txt
+
+#unwanted dir
+/test
+/bootstrap
+
+#test files
+*.gcda
+*.gcno
